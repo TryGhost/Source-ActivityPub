@@ -195,14 +195,14 @@ importers:
         specifier: 2.1.0
         version: 2.1.0
       concurrently:
-        specifier: 10.0.7
-        version: 10.0.7
+        specifier: 10.1.0
+        version: 10.1.0
       cssnano:
         specifier: 10.0.0
         version: 10.0.0(postcss@8.5.34)
       gscan:
         specifier: 6.7.0
-        version: 6.7.0(bare-buffer@3.7.3)(supports-color@10.2.2)
+        version: 6.7.0(bare-buffer@3.7.3)(supports-color@11.0.0)
       gulp:
         specifier: 5.0.1
         version: 5.0.1
@@ -211,7 +211,7 @@ importers:
         version: 2.6.1
       gulp-livereload:
         specifier: 4.0.2
-        version: 4.0.2(supports-color@10.2.2)
+        version: 4.0.2(supports-color@11.0.0)
       gulp-postcss:
         specifier: 10.0.0
         version: 10.0.0(jiti@2.7.0)(postcss@8.5.34)
@@ -754,8 +754,8 @@ packages:
   concat-with-sourcemaps@1.1.0:
     resolution: {integrity: sha512-4gEjHJFT9e+2W/77h/DS5SGUgwDaOwprX8L/gl5+3ixnzkVJJsZWDSelmN3Oilw3LNDZjZV0yqH1hLG3k6nghg==}
 
-  concurrently@10.0.7:
-    resolution: {integrity: sha512-zMCeLhawVIj3SLbpg0/BWCdJl1wcBSpcHKbNrhaM01P3xAlEWcH30Lea2q+F4uGZ7YM0scDK0dgpWyn1uCJj6w==}
+  concurrently@10.1.0:
+    resolution: {integrity: sha512-Zg+cmqvXKtvYnrticZHTusSBbkerXjBJUjvta/ujFIskBX3luCQrKIX/yTuFC42XS/6x6Voe/NeAjwsfrdFz0g==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1670,6 +1670,10 @@ packages:
     resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
     engines: {node: '>=18'}
 
+  string-width@8.3.0:
+    resolution: {integrity: sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ==}
+    engines: {node: '>=20'}
+
   string_decoder@0.10.31:
     resolution: {integrity: sha512-ev2QzSzWPYmy9GuqfIVildA4OdcGLeFZQrq5ys6RtiuF+RQQiZWr8TZNyAcuVXyQRYfEO+MsoB/1BuQVhOJuoQ==}
 
@@ -1687,9 +1691,9 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
 
-  supports-color@10.2.2:
-    resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
-    engines: {node: '>=18'}
+  supports-color@11.0.0:
+    resolution: {integrity: sha512-/zyImLdxhdygBIaVX0xTlQhKaCDLCrm665aqHk8xqK/Pa6k61fL6gwQGQq1k31yNyz6x55PppQgF2DMyPQa5xw==}
+    engines: {node: '>=22'}
 
   supports-color@5.5.0:
     resolution: {integrity: sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==}
@@ -1866,8 +1870,8 @@ packages:
     resolution: {integrity: sha512-Nt9ZJjXTv5R8MHbqby/wXQ6Gi0Bb3TcYZkR1bzuL4yB2OxWPkXknz513gEF0GoA6tn00UpbPvERW8rzCuWCA6w==}
     engines: {node: '>=10'}
 
-  yargs@18.0.0:
-    resolution: {integrity: sha512-4UEqdc2RYGHZc7Doyqkrqiln3p9X2DZVxaGbwhn2pi7MrRagKaOcIKe8L3OxYcbhXLgLFUS3zAYuQjKBQgmuNg==}
+  yargs@18.2.0:
+    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yauzl@3.4.0:
@@ -2045,18 +2049,18 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tryghost/debug@2.3.23(supports-color@10.2.2)':
+  '@tryghost/debug@2.3.23(supports-color@11.0.0)':
     dependencies:
       '@tryghost/root-utils': 2.4.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
 
   '@tryghost/errors@3.4.8': {}
 
-  '@tryghost/mongo-knex@0.12.0(supports-color@10.2.2)':
+  '@tryghost/mongo-knex@0.12.0(supports-color@11.0.0)':
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       lodash: 4.18.1
     transitivePeerDependencies:
       - supports-color
@@ -2069,9 +2073,9 @@ snapshots:
     dependencies:
       luxon: 3.7.2
 
-  '@tryghost/nql@0.13.6(supports-color@10.2.2)':
+  '@tryghost/nql@0.13.6(supports-color@11.0.0)':
     dependencies:
-      '@tryghost/mongo-knex': 0.12.0(supports-color@10.2.2)
+      '@tryghost/mongo-knex': 0.12.0(supports-color@11.0.0)
       '@tryghost/mongo-utils': 0.6.7
       '@tryghost/nql-lang': 0.7.2
       lodash: 4.18.1
@@ -2385,14 +2389,14 @@ snapshots:
     dependencies:
       source-map: 0.6.1
 
-  concurrently@10.0.7:
+  concurrently@10.1.0:
     dependencies:
-      chalk: 5.6.2
+      chalk: 6.0.1
       rxjs: 7.8.2
       shell-quote: 1.12.0
-      supports-color: 10.2.2
+      supports-color: 11.0.0
       tree-kill: 1.2.2
-      yargs: 18.0.0
+      yargs: 18.2.0
 
   continuable-cache@0.3.1: {}
 
@@ -2421,17 +2425,17 @@ snapshots:
       postcss: 8.5.34
       postcss-calc: 11.3.0(postcss@8.5.34)
 
-  debug@3.2.7(supports-color@10.2.2):
+  debug@3.2.7(supports-color@11.0.0):
     dependencies:
       ms: 2.1.3
     optionalDependencies:
-      supports-color: 10.2.2
+      supports-color: 11.0.0
 
-  debug@4.4.3(supports-color@10.2.2):
+  debug@4.4.3(supports-color@11.0.0):
     dependencies:
       ms: 2.1.3
     optionalDependencies:
-      supports-color: 10.2.2
+      supports-color: 11.0.0
 
   detect-file@1.0.0: {}
 
@@ -2672,11 +2676,11 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  gscan@6.7.0(bare-buffer@3.7.3)(supports-color@10.2.2):
+  gscan@6.7.0(bare-buffer@3.7.3)(supports-color@11.0.0):
     dependencies:
-      '@tryghost/debug': 2.3.23(supports-color@10.2.2)
+      '@tryghost/debug': 2.3.23(supports-color@11.0.0)
       '@tryghost/errors': 3.4.8
-      '@tryghost/nql': 0.13.6(supports-color@10.2.2)
+      '@tryghost/nql': 0.13.6(supports-color@11.0.0)
       '@tryghost/pretty-cli': 3.4.4
       '@tryghost/zip': 4.1.0(bare-buffer@3.7.3)
       chalk: 6.0.1
@@ -2711,14 +2715,14 @@ snapshots:
       through2: 2.0.5
       vinyl: 2.2.1
 
-  gulp-livereload@4.0.2(supports-color@10.2.2):
+  gulp-livereload@4.0.2(supports-color@11.0.0):
     dependencies:
       chalk: 2.4.2
-      debug: 3.2.7(supports-color@10.2.2)
+      debug: 3.2.7(supports-color@11.0.0)
       fancy-log: 1.3.3
       lodash.assign: 4.2.0
       readable-stream: 3.6.2
-      tiny-lr: 1.1.1(supports-color@10.2.2)
+      tiny-lr: 1.1.1(supports-color@11.0.0)
       vinyl: 2.2.1
     transitivePeerDependencies:
       - supports-color
@@ -3292,6 +3296,11 @@ snapshots:
       get-east-asian-width: 1.7.0
       strip-ansi: 7.2.0
 
+  string-width@8.3.0:
+    dependencies:
+      get-east-asian-width: 1.7.0
+      strip-ansi: 7.2.0
+
   string_decoder@0.10.31: {}
 
   string_decoder@1.1.1:
@@ -3310,7 +3319,7 @@ snapshots:
     dependencies:
       ansi-regex: 6.6.0
 
-  supports-color@10.2.2: {}
+  supports-color@11.0.0: {}
 
   supports-color@5.5.0:
     dependencies:
@@ -3363,10 +3372,10 @@ snapshots:
 
   time-stamp@1.1.0: {}
 
-  tiny-lr@1.1.1(supports-color@10.2.2):
+  tiny-lr@1.1.1(supports-color@11.0.0):
     dependencies:
       body: 5.1.0
-      debug: 3.2.7(supports-color@10.2.2)
+      debug: 3.2.7(supports-color@11.0.0)
       faye-websocket: 0.10.0
       livereload-js: 2.4.0
       object-assign: 4.1.1
@@ -3529,12 +3538,12 @@ snapshots:
       y18n: 5.0.8
       yargs-parser: 20.2.9
 
-  yargs@18.0.0:
+  yargs@18.2.0:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
       get-caller-file: 2.0.5
-      string-width: 7.2.0
+      string-width: 8.3.0
       y18n: 5.0.8
       yargs-parser: 22.0.0
 
