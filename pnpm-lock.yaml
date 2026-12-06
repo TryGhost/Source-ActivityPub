@@ -198,8 +198,8 @@ importers:
         specifier: 10.1.0
         version: 10.1.0
       cssnano:
-        specifier: 10.0.0
-        version: 10.0.0(postcss@8.5.34)
+        specifier: 10.0.1
+        version: 10.0.1(postcss@8.5.34)
       gscan:
         specifier: 6.7.0
         version: 6.7.0(bare-buffer@3.7.3)(supports-color@11.0.0)
@@ -781,11 +781,11 @@ packages:
     resolution: {integrity: sha512-IBWsY8xznyQrcHn8h4bC8/4ErNke5elzgG8GcqF4RFPw6aHkWWRc7Tgw6upjaTX/CT/yQgqYENkxYsTYN+hW2g==}
     engines: {node: '>=18'}
 
-  cssnano@10.0.0:
-    resolution: {integrity: sha512-Ic7KNIMa4syYihwK6OwjdTuqi/XuYUMHeOi1rwFT40wkPhlQ6XOPc3rGcooGdinq0eJIKZh1YSmt5mCySs9wQg==}
+  cssnano@10.0.1:
+    resolution: {integrity: sha512-DQme3LsWE8PlaM4pyNY4XeCtRTLBSm1I82ovKUPcZHtsnHYbgxvxgGm187J+tyTj7j0zoWCOKClvJR/ugMu2MQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.29
+      postcss: ^8.5.34
 
   debug@3.2.7:
     resolution: {integrity: sha512-CFjzYYAi4ThfiQvizrFQevTTXHtnCqWfe7x1AhgEscTz6ZbLbfoLRLPugTQyBth6f8ZERVUSyWHFD/7Wu4t1XQ==}
@@ -2416,7 +2416,7 @@ snapshots:
       crc-32: 1.2.2
       readable-stream: 4.8.0
 
-  cssnano@10.0.0(postcss@8.5.34):
+  cssnano@10.0.1(postcss@8.5.34):
     dependencies:
       '@colordx/core': 7.5.0
       '@csstools/css-tokenizer': 4.0.3
